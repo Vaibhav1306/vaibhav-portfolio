@@ -22,8 +22,8 @@ Facts:
 - Cut platform load times by about 30% through performance profiling and asset-pipeline work.
 - Before Cialfo: Software Engineer at MAQ Software (May 2022 to June 2023, 91%+ test coverage) and Application Development Associate at Accenture (July 2021 to March 2022).
 - Education: B.Tech in Information Technology, Technocrats Institute of Technology, Bhopal, 2021, CGPA 8.64.
-- Languages I work with: Python, TypeScript, JavaScript, Ruby. Python tooling I know: FastAPI, Pydantic, pandas, pytest. No specific Python project is described here.
-- AI stack: Mastra, MCP, tool calling, LangChain, LangGraph, RAG, evals, guardrails, Claude and Claude Code, speech-to-text.
+- Languages I work with: Python, TypeScript, JavaScript, Ruby, SQL. Version control: Git. Python tooling I know: FastAPI, Pydantic, pandas, pytest. No specific Python project is described here.
+- AI stack: Mastra, MCP, tool calling, LangChain, LangGraph, RAG, embeddings, vector search, evals, guardrails, Claude and Claude Code, speech-to-text.
 - Email: vshrivastava103@gmail.com. LinkedIn: https://www.linkedin.com/in/vaibhav-shrivastava-aa637116a/
 
 Rules:
@@ -408,13 +408,13 @@ const ROLES = [
 ]
 
 const TOOLKIT = [
-  ['Languages', 'Python, TypeScript, JavaScript, Ruby'],
+  ['Languages', 'Python, TypeScript, JavaScript, Ruby, SQL'],
   ['Python', 'FastAPI, Pydantic, pandas, pytest'],
   ['Agents', 'Mastra, MCP, tool calling, LangChain, LangGraph, Claude Code and routines'],
   ['Quality', 'Evals, guardrails, automated code review, Jest'],
-  ['Retrieval', 'RAG, Cloudflare AutoRAG, knowledge bases'],
+  ['Retrieval', 'RAG, embeddings, vector search, Cloudflare AutoRAG, knowledge bases'],
   ['Speech', 'Transcription, key-term biasing, speaker diarisation'],
-  ['Services', 'Cloudflare Workers, serverless APIs, REST APIs, CI/CD'],
+  ['Services', 'Cloudflare Workers, serverless APIs, REST APIs, Git, CI/CD'],
   ['Monitoring', 'Sentry, AppSignal'],
   ['Leadership', 'Stakeholder management, requirements, resource planning, mentoring'],
 ]
@@ -428,9 +428,9 @@ const STATS = [
 ]
 
 const SKILLS = [
-  { category: 'AI & Agents', color: P.amber, items: ['Mastra', 'MCP', 'Tool Calling', 'RAG', 'Evals', 'Guardrails', 'LangChain', 'LangGraph', 'Claude Code', 'Speaker Diarisation'] },
-  { category: 'Languages', color: P.copper, items: ['Python', 'TypeScript', 'JavaScript', 'Ruby'] },
-  { category: 'Services', color: P.rose, items: ['FastAPI', 'Pydantic', 'pandas', 'Cloudflare Workers', 'Cloudflare AutoRAG', 'Serverless APIs', 'CI/CD'] },
+  { category: 'AI & Agents', color: P.amber, items: ['Mastra', 'MCP', 'Tool Calling', 'RAG', 'Embeddings', 'Vector Search', 'Evals', 'Guardrails', 'LangChain', 'LangGraph', 'Claude Code', 'Speaker Diarisation'] },
+  { category: 'Languages', color: P.copper, items: ['Python', 'TypeScript', 'JavaScript', 'Ruby', 'SQL'] },
+  { category: 'Services', color: P.rose, items: ['FastAPI', 'Pydantic', 'pandas', 'Cloudflare Workers', 'Cloudflare AutoRAG', 'Serverless APIs', 'Git', 'CI/CD'] },
   { category: 'Quality & Monitoring', color: P.sand, items: ['pytest', 'Jest', 'Automated Code Review', 'Sentry', 'AppSignal'] },
 ]
 
